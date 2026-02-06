@@ -16,8 +16,8 @@ interface RegistrationChoiceDialogProps {
 }
 
 // Google Form Links
-const HACKATHON_FORM_LINK = "https://docs.google.com/forms/d/e/1FAIpQLSem_egKA8xL8LhqNKEnMSRQ-k2WQTm8p7gIHlYzbZtvSM9f3Q/viewform?usp=header";
-const EVENT_FORM_LINK = "https://docs.google.com/forms/d/e/1FAIpQLSem_egKA8xL8LhqNKEnMSRQ-k2WQTm8p7gIHlYzbZtvSM9f3Q/viewform?usp=header";
+const HACKATHON_FORM_LINK = "https://docs.google.com/forms/d/e/1FAIpQLSdctXWvcpyjKM3YDpMWfe29u6738GrAEJZpCFlc7wqzUgXNRg/viewform?usp=sharing&ouid=116850940251382123866";
+const EVENT_FORM_LINK = "https://docs.google.com/forms/d/e/1FAIpQLSem_egKA8xL8LhqNKEnMSRQ-k2WQTm8p7gIHlYzbZtvSM9f3Q/viewform?usp=sharing&ouid=116850940251382123866";
 
 const RegistrationChoiceDialog = ({
     open,

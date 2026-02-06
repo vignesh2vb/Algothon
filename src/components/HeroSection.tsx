@@ -16,32 +16,25 @@ const HeroSection = ({ onRegisterClick }: HeroSectionProps) => {
       <div className="absolute inset-0 bg-radial-glow" />
 
       <div className="relative z-10 text-center w-full max-w-5xl mx-auto">
-        {/* Logos - Stack vertically on very small screens */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 md:gap-16 mb-6 sm:mb-8 animate-slide-up">
-          {/* On mobile: horizontal row with logos and center text */}
-          <div className="flex items-center justify-center gap-4 sm:gap-8 md:gap-16">
+        <div className="flex flex-col items-center justify-center mb-6 sm:mb-8 animate-slide-up">
+          <div className="flex items-center justify-center gap-3 sm:gap-8 md:gap-16">
             <img
               src={tpgitLogo}
               alt="TPGIT Logo"
-              className="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 lg:w-24 lg:h-24 object-contain"
+              className="w-10 h-10 xs:w-12 xs:h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 lg:w-24 lg:h-24 object-contain"
             />
-            <div className="text-center hidden sm:block">
-              <h2 className="text-base sm:text-lg md:text-xl font-display text-primary">Thanthai Periyar</h2>
-              <p className="text-xs sm:text-sm md:text-base text-muted-foreground">Government Institute of Technology</p>
+            <div className="text-center">
+              <h2 className="text-[10px] xs:text-xs sm:text-lg md:text-xl font-display text-primary leading-tight">Thanthai Periyar</h2>
+              <p className="text-[8px] xs:text-[10px] sm:text-sm md:text-base text-muted-foreground leading-tight">Government Institute of Technology</p>
             </div>
             {/* Algothon Logo - wrapper for proper circular display */}
-            <div className="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 lg:w-24 lg:h-24 rounded-full overflow-hidden border-2 border-primary/30 flex-shrink-0">
+            <div className="w-10 h-10 xs:w-12 xs:h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 lg:w-24 lg:h-24 rounded-full overflow-hidden border-2 border-primary/30 flex-shrink-0">
               <img
                 src={algothonLogo}
                 alt="Algothon Logo"
                 className="w-full h-full object-cover"
               />
             </div>
-          </div>
-          {/* College name visible on mobile below logos */}
-          <div className="text-center sm:hidden">
-            <h2 className="text-sm font-display text-primary">Thanthai Periyar</h2>
-            <p className="text-xs text-muted-foreground">Government Institute of Technology</p>
           </div>
         </div>
 
